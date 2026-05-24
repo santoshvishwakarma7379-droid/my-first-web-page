@@ -1,0 +1,13 @@
+.head{
+    margin:auto;
+    border: 2px;
+
+}
+.box{
+    border: 2px;
+    background-color: aquamarine;
+    margin: 3px;
+    padding-left: 3px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
